@@ -1,0 +1,8 @@
+# Resultados brutos (opcional — descomente se não quiser versionar os logs)
+# resultados/
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+*.swp
+*~
